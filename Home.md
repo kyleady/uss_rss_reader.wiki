@@ -1,5 +1,3 @@
-## Purpose
-
 A simple site for creating users, saving RSS feeds, and updating their associated Articles.
 
 ## Authors
