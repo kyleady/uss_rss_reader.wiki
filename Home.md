@@ -7,7 +7,7 @@ A simple site for creating users, saving RSS feeds, and updating their associate
 ## Table of Contents
 
 * [Models](https://github.com/kyleady/uss_rss_reader/wiki/Models)
-* Routes
+* [Views](https://github.com/kyleady/uss_rss_reader/wiki/Views)
 * SuckerPunch Jobs
 * Tests
 
